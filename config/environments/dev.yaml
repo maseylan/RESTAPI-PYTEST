@@ -1,0 +1,6 @@
+base_url: https://xx.trainero.com/
+headers:
+  Accept: application/json
+  Content-Type: application/json
+timeout: 30
+verify_ssl: false

@@ -1,0 +1,6 @@
+base_url: https://api.example.com
+headers:
+  Accept: application/json
+  Content-Type: application/json
+timeout: 20
+verify_ssl: true

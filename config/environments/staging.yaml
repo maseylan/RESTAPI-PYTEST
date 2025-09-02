@@ -1,0 +1,6 @@
+base_url: https://staging-api.example.com
+headers:
+  Accept: application/json
+  Content-Type: application/json
+timeout: 30
+verify_ssl: true
